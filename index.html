@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Copy</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<script>
+  const card = "5614 0000 0000 0001"; // ← ТУТ НОМЕР КАРТЫ
+  Telegram.WebApp.ready();
+  navigator.clipboard.writeText(card).then(() => {
+    Telegram.WebApp.close();
+  });
+</script>
+</body>
+</html>
